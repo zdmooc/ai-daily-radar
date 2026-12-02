@@ -2,6 +2,96 @@
  "date": "2026-12-02",
  "items": [
   {
+   "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+   "url": "https://huggingface.co/papers/2612.02356",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It…",
+   "authors": [
+    "Jiashi Lin",
+    "Jianghan Shen",
+    "Chenyu Wang",
+    "Jie Huang",
+    "Yiling Zhou",
+    "Junzhi Ning"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.02356",
+   "discussion_url": null,
+   "engagement": 56,
+   "also_in": [],
+   "arxiv_id": "2612.02356",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "science",
+    "agents",
+    "open-source"
+   ],
+   "score": 60,
+   "id": "a46dc7cc750f"
+  },
+  {
+   "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+   "url": "https://huggingface.co/papers/2612.01681",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for later decisions and struggle with accumulating context noise and irreversible context compaction. To address these challenges, we propose Self-Context, a graph-based plug-and-play framework between the LLM and its native harness. It allows the LLM to take over context management…",
+   "authors": [
+    "Ziheng Wang",
+    "Chengyi Yang",
+    "Renxu Bao",
+    "Zhishang Xiang",
+    "Chengsong Huang",
+    "Wenhao Li"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.01681",
+   "discussion_url": null,
+   "engagement": 14,
+   "also_in": [],
+   "arxiv_id": "2612.01681",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "llm"
+   ],
+   "score": 57,
+   "id": "c9683c5ffb00"
+  },
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://huggingface.co/papers/2612.02442",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on…",
+   "authors": [
+    "Zezi Zeng",
+    "Yuke Zhao",
+    "Muzhao Tian",
+    "Yifan Yang",
+    "Qi Dai",
+    "Bei Liu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.02442",
+   "discussion_url": null,
+   "engagement": 125,
+   "also_in": [],
+   "arxiv_id": "2612.02442",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents"
+   ],
+   "score": 57,
+   "id": "4ac4d49fac1a"
+  },
+  {
    "title": "OpenAI and AWS expand partnership at re:Invent",
    "url": "https://openai.com/index/openai-aws-reinvent-2026",
    "source_id": "openai",
@@ -22,6 +112,269 @@
    ],
    "score": 55,
    "id": "574d73863e27"
+  },
+  {
+   "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+   "url": "https://huggingface.co/papers/2612.02431",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-model weights fixed. EvalOpt combines disagreement-based preference mining with depth-first evaluator…",
+   "authors": [
+    "Muzhao Tian",
+    "Anzhe Cheng",
+    "Zezi Zeng",
+    "Yifan Yang",
+    "Yan Li",
+    "Xin Gao"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.02431",
+   "discussion_url": null,
+   "engagement": 58,
+   "also_in": [],
+   "arxiv_id": "2612.02431",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "evals"
+   ],
+   "score": 55,
+   "id": "94671384b0ab"
+  },
+  {
+   "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
+   "url": "https://huggingface.co/papers/2612.01696",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Humanoid robots have made rapid progress in locomotion and whole-body control, but still struggle with tasks that combine moving around a scene with precise tool use. Pool is one such task: a small error in the cue ball's launch direction makes the object ball miss the pocket, and before each shot the robot must walk to a spot from which it can strike without the cue touching the table or other balls. To address these challenges, we present PoolBot, a hierarchical framework that integrates an execution-aware shot planner with reinforcement learning (RL) policies for walking and striking. The…",
+   "authors": [
+    "Haotian Meng",
+    "Ting Huang",
+    "Mingju Gao",
+    "Hao Tang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.01696",
+   "discussion_url": null,
+   "engagement": 8,
+   "also_in": [],
+   "arxiv_id": "2612.01696",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "robotics",
+    "agents"
+   ],
+   "score": 55,
+   "id": "03540a25704a"
+  },
+  {
+   "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+   "url": "https://huggingface.co/papers/2612.02438",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines record odors. However, olfactory reasoning lacks benchmarks: existing olfaction datasets focus on odor classification or retrieval, and multimodal benchmarks omit olfaction. To this end, we introduce SniffQA, to our knowledge the first benchmark for vision-olfaction-language (VOL) question answering, with 30K questions across 16 tasks on 4,596 images, each assigned real e-nose recordings of 111 food-odor mixtures. We fix the smell of each image before writing its questions…",
+   "authors": [
+    "Like Liu",
+    "Shriram Damodaran",
+    "Soumyaratna Debnath",
+    "Jiayi Sun",
+    "Lin Wang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.02438",
+   "discussion_url": null,
+   "engagement": 6,
+   "also_in": [],
+   "arxiv_id": "2612.02438",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "evals",
+    "rag"
+   ],
+   "score": 55,
+   "id": "72ae174fa41d"
+  },
+  {
+   "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
+   "url": "https://huggingface.co/papers/2612.01380",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Open-vocabulary 3D visual grounding from streaming observations requires embodied agents to preserve visual and geometric evidence for queries about previously observed objects. Existing methods based on 3D Gaussian Splatting (3DGS) often precompute and store detailed semantic representations, increasing processing and storage costs as observations accumulate and risking a mismatch with the object granularity and spatial relations required by later queries. We propose OnQue, a novel agentic memory framework for efficient grounding using 3DGS. OnQue separates Persistent Spatial Memory (PSM)…",
+   "authors": [
+    "Jaeyoon Lee",
+    "Hojoon Jung",
+    "Woohyeon Kim",
+    "Jihyong Oh",
+    "Jongwon Choi"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.01380",
+   "discussion_url": null,
+   "engagement": 4,
+   "also_in": [],
+   "arxiv_id": "2612.01380",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "robotics"
+   ],
+   "score": 54,
+   "id": "7ece158df28d"
+  },
+  {
+   "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+   "url": "https://huggingface.co/papers/2612.02432",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models…",
+   "authors": [
+    "Yanqing Liu",
+    "Letian Zhang",
+    "Huaxiu Yao",
+    "Zeyu Zheng",
+    "Yuyin Zhou",
+    "Cihang Xie"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.02432",
+   "discussion_url": null,
+   "engagement": 2,
+   "also_in": [],
+   "arxiv_id": "2612.02432",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "rag",
+    "multimodal",
+    "open-source"
+   ],
+   "score": 52,
+   "id": "85087daf90e9"
+  },
+  {
+   "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+   "url": "https://huggingface.co/papers/2612.01153",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past interactions. Several methods rely on domain-specific pretraining or label historical interactions using repeated value updates or a trained teacher. We show that neither is necessary for high-dimensional visual tasks and introduce Visual In-context Monte Carlo (VIMC) reinforcement…",
+   "authors": [
+    "Heng-Zhuang Li",
+    "Zhen Xu",
+    "Hao-Run Cai",
+    "Si-Yang Liu",
+    "Jun-Peng Jiang",
+    "Han-Jia Ye"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.01153",
+   "discussion_url": null,
+   "engagement": 14,
+   "also_in": [],
+   "arxiv_id": "2612.01153",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "robotics"
+   ],
+   "score": 52,
+   "id": "a7019ec33aca"
+  },
+  {
+   "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+   "url": "https://huggingface.co/papers/2612.01881",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce EnterpriseSim, an open-source, PostgreSQL-based gym of 83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments. It injects ambiguous timeouts, runs four live background…",
+   "authors": [
+    "Dolly Sah",
+    "Tanmay Sah",
+    "Harshul Jain",
+    "Tanya Sah",
+    "Saroj Pradhan"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.01881",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.01881",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "evals",
+    "open-source"
+   ],
+   "score": 51,
+   "id": "bfabf557c670"
+  },
+  {
+   "title": "Steering Policies with Emergent Registers",
+   "url": "https://huggingface.co/papers/2612.01958",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Vision-language-action (VLA) policies acquire rich manipulation skills, yet deployment may require using these skills in ways not seen during training, such as manipulating new objects, correcting an ongoing reach, or avoiding a designated region. Test-time steering can provide guidance to the policy for these issues without retraining. Prior steering methods largely modify the action-generation process, such as its latent noise or flow dynamics. We instead ask whether steering can act through visual representations within the VLM backbone. Across multiple VLAs, we find that action tokens…",
+   "authors": [
+    "Bahri Batuhan Bilecen",
+    "Korrawe Karunratanakul",
+    "Vasileios Choutas",
+    "Thabo Beeler",
+    "Bernt Schiele",
+    "Jan Eric Lenssen"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.01958",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.01958",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "mlops"
+   ],
+   "score": 51,
+   "id": "5ce1bcca25de"
+  },
+  {
+   "title": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+   "url": "https://huggingface.co/papers/2612.00868",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Retrieval systems and agents use reranker scores not only to order candidates but as decisions: which documents to keep, and whether any is relevant. Current models trade one use for the other: rerankers order well but decide poorly at one threshold, and a dedicated decision model decides well but ranks worse. Instinct-Reranker (0.8B, 2B, and 4B) judges each candidate on its own under a task instruction and returns P(yes) in one forward pass, trained so that its score level stays stable across retrains. As rankers, our models match or outperform open rerankers of their size on most of nine…",
+   "authors": [
+    "Siqiao Xue",
+    "Zexian Zhang",
+    "Ning Hu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.00868",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.00868",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "rag",
+    "agents"
+   ],
+   "score": 51,
+   "id": "0e203c016bba"
   },
   {
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -139,6 +492,97 @@
    "id": "f9c7bc1db09b"
   },
   {
+   "title": "Stereo Geometry Transformer",
+   "url": "https://huggingface.co/papers/2612.01501",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "We present Stereo Geometry Transformer (SGT), a large transformer for full-resolution stereo matching with strong zero-shot generalization. Despite the success of transformers in 3D vision, effective model scaling for full-resolution stereo matching remains challenging. SGT retains simple geometric guidance and uses standard vision transformer architectures for disparity initialization and iterative refinement, maintaining dense features, recurrent states, and disparity predictions at full image resolution. Our analysis identifies refinement as a key performance bottleneck and guides the…",
+   "authors": [
+    "Junpeng Jing",
+    "Yihan Wang",
+    "Zhelun Shen",
+    "Rolandos Alexandros Potamias",
+    "Stefanos Zafeiriou",
+    "Jiankang Deng"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.01501",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.01501",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "multimodal"
+   ],
+   "score": 50,
+   "id": "bfdd0b89f5bb"
+  },
+  {
+   "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
+   "url": "https://huggingface.co/papers/2612.01356",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Large language models (LLMs) are increasingly used in hardware-oriented coding workflows, yet open resources for evaluating first-pass RTL beyond execution remain limited. We present VeriScope, an open benchmark and evaluation suite of 568 problems spanning basic combinational gates through module-level designs and a 95-task L4+ top-end slice (92 L4 system tasks plus 3 L5 stress tests). A developer agent receives a natural-language task brief, returns a single RTL draft, and that artifact is evaluated through objective execution plus RTL-level and artifact-level review incorporating waveform…",
+   "authors": [
+    "Wei Zhang",
+    "Jian Yang",
+    "Jiajun Wu",
+    "Junhang Cheng",
+    "Chufan He",
+    "Yihang Lou"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.01356",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.01356",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "evals",
+    "code",
+    "agents"
+   ],
+   "score": 50,
+   "id": "da30d1a32591"
+  },
+  {
+   "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+   "url": "https://huggingface.co/papers/2612.01122",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Large language models are increasingly deployed as general-purpose assistants to fulfill everyday user requests across applications and services. As their performance on individual tasks improves, a central question is whether agents can reliably complete entire everyday projects without further human intervention. We introduce HandsOffBench, a benchmark comprising 32 everyday projects in a dynamic simulated world featuring 70 web applications, 194 stateful services, and code execution environments. Collected from individuals with diverse backgrounds, these projects require coordinating…",
+   "authors": [
+    "Yuxin Chen",
+    "Zhengzhou Cai",
+    "Yi Zhang",
+    "Ziang Ye",
+    "Yaorui Shi",
+    "Mayongyi Jin"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.01122",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.01122",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "evals"
+   ],
+   "score": 50,
+   "id": "0a2315f40502"
+  },
+  {
    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
    "source_id": "hacker-news",
@@ -159,6 +603,52 @@
    ],
    "score": 49,
    "id": "61444d911f5b"
+  },
+  {
+   "title": "Cryptopocalypse",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-01T15:37:49+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50716305",
+   "engagement": 669,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 46,
+   "id": "d4367fbb3652"
+  },
+  {
+   "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
+   "url": "https://huggingface.co/papers/2612.02445",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image independently overlooks details visible in other views, while generative restoration may introduce plausible content that does not match the scene. Using complementary views is challenging because viewpoint changes, partial overlap, and varying image quality make useful reference content difficult to associate with the target. We propose CoRest, a reference-conditioned restoration method that adapts a pretrained video generative model to recover degraded images using…",
+   "authors": [
+    "Yu-Ju Tsai",
+    "Lee Hsin-Ying",
+    "Ming-Hsuan Yang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.02445",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.02445",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 46,
+   "id": "7b9d7ec8c7cb"
   },
   {
    "title": "Cryptanalytic result from Anthropic: paper title leaked",
@@ -503,6 +993,125 @@
    "id": "e238c675d14d"
   },
   {
+   "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+   "url": "https://huggingface.co/papers/2612.02380",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-11-30T19:00:00+00:00",
+   "excerpt": "When twelve frontier models from three labs agree against MMLU's answer key, the key is wrong on all 63 of those questions that experts or published sources can settle. The 142 public reward models of 17 developers err so alike that they count as 2.6 independent ones. When thirteen graders, the human vote among them, rank thirteen groups of reward models, they crown eleven different champions. Such shared errors and rankings are read as facts about the models. We show that they are made by keys, teachers and graders, and that one law joins the three. As models improve, learn from teachers or…",
+   "authors": [
+    "Liang Yue",
+    "Eric A. Vance"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.02380",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.02380",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 40,
+   "id": "c1213623d988"
+  },
+  {
+   "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+   "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-02T12:59:04+00:00",
+   "excerpt": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters. In an early lab test, researchers used Cellgemma to identify a way to make thyroid cancer cells that had resisted treatment vulnerable to existing therapies. The article Google Deepmind's new AI maps active human genes to predict…",
+   "authors": [
+    "Manuel Uth"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 35,
+   "id": "bc8abd7e8820"
+  },
+  {
+   "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+   "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-02T12:43:38+00:00",
+   "excerpt": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU. The article Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout appeared first on The Decoder .",
+   "authors": [
+    "Maximilian Schreiner"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents"
+   ],
+   "score": 35,
+   "id": "14fb1dd5c768"
+  },
+  {
+   "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+   "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-02T12:42:42+00:00",
+   "excerpt": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that have to monitor millions of human-AI conversations. The article Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 35,
+   "id": "ba8e70d862fd"
+  },
+  {
+   "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+   "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-02T12:41:00+00:00",
+   "excerpt": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia. The article Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028 appeared first on The Decoder .",
+   "authors": [
+    "Maximilian Schreiner"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 35,
+   "id": "cae244abb1a6"
+  },
+  {
    "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
    "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
    "source_id": "the-decoder",
@@ -573,6 +1182,108 @@
    ],
    "score": 35,
    "id": "fa03a191c3aa"
+  },
+  {
+   "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
+   "url": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-02T08:38:21+00:00",
+   "excerpt": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027. The post Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "open-source"
+   ],
+   "score": 30,
+   "id": "162579dd47ab"
+  },
+  {
+   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+   "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-02T06:54:35+00:00",
+   "excerpt": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits. The post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "science",
+    "open-source"
+   ],
+   "score": 30,
+   "id": "00707ec3f232"
+  },
+  {
+   "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+   "url": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-02T06:25:46+00:00",
+   "excerpt": "Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74.2% on DeepSWE and runs on Bedrock or self-hosted vLLM and SGLang. The post Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "open-source",
+    "code",
+    "agents"
+   ],
+   "score": 30,
+   "id": "3fb7a83bb469"
+  },
+  {
+   "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked",
+   "url": "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-02T04:34:56+00:00",
+   "excerpt": "Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.ai on latency, pricing, licensing, governance and deployment. The post 10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "regulation",
+    "mlops",
+    "business"
+   ],
+   "score": 30,
+   "id": "7b83a365c65a"
   },
   {
    "title": "Children, AI, and chatbots",
@@ -695,6 +1406,6 @@
    "id": "ee4e4a501898"
   }
  ],
- "generated_at": "2026-12-01T23:51:07.381673+00:00",
+ "generated_at": "2026-12-02T13:15:11.045584+00:00",
  "llm": "none"
 }
