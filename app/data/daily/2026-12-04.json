@@ -86,6 +86,28 @@
    "id": "0f2433724168"
   },
   {
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-04T16:00:00+00:00",
+   "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "business"
+   ],
+   "score": 55,
+   "id": "9d2088865661"
+  },
+  {
    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
    "url": "https://huggingface.co/papers/2612.05163",
    "source_id": "hf-daily-papers",
@@ -115,6 +137,29 @@
    ],
    "score": 55,
    "id": "e3655e550139"
+  },
+  {
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-04T18:03:19+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+   "engagement": 232,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "safety",
+    "llm"
+   ],
+   "score": 54,
+   "id": "977b13d55e77"
   },
   {
    "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
@@ -397,6 +442,28 @@
    "id": "daf2557be07a"
   },
   {
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-04T13:52:04+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50760716",
+   "engagement": 236,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "business"
+   ],
+   "score": 49,
+   "id": "f51f5f4dfa94"
+  },
+  {
    "title": "Personal Finance in Claude",
    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
    "source_id": "hacker-news",
@@ -448,6 +515,46 @@
    "id": "0f07c9c9c11a"
   },
   {
+   "title": "How I almost found the eMudhra d=4 Private Key",
+   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-04T09:15:31+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50758376",
+   "engagement": 337,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 45,
+   "id": "aee9a77e6c0c"
+  },
+  {
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-04T04:14:12+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50756365",
+   "engagement": 352,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 45,
+   "id": "0f95fa92ee4c"
+  },
+  {
    "title": "I quit big tech to build with AI",
    "url": "https://drawsolve.com/blog/building-with-ai",
    "source_id": "hacker-news",
@@ -490,6 +597,26 @@
    "id": "dbb2285f26a4"
   },
   {
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-04T19:32:35+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50765700",
+   "engagement": 85,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 41,
+   "id": "3267369d6539"
+  },
+  {
    "title": "D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis",
    "url": "https://huggingface.co/papers/2612.03383",
    "source_id": "hf-daily-papers",
@@ -515,6 +642,128 @@
    "tags": [],
    "score": 41,
    "id": "4dfc0e89518d"
+  },
+  {
+   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+   "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-04T17:12:56+00:00",
+   "excerpt": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model appeared first on The Decoder .",
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "open-source",
+    "robotics",
+    "evals"
+   ],
+   "score": 40,
+   "id": "532dbb82caf9"
+  },
+  {
+   "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+   "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-04T17:01:32+00:00",
+   "excerpt": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035. The article EU and eight major corporations launch chip and industrial AI push to catch up with the US and China appeared first on The Decoder .",
+   "authors": [
+    "Manuel Uth"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra",
+    "llm",
+    "business"
+   ],
+   "score": 40,
+   "id": "d9a001803e72"
+  },
+  {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source_id": "huggingface-blog",
+   "source_name": "Hugging Face Blog",
+   "category": "news",
+   "published": "2026-12-04T15:30:06+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 40,
+   "id": "294380d1fa5d"
+  },
+  {
+   "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+   "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-04T11:23:35+00:00",
+   "excerpt": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says appeared first on The Decoder .",
+   "authors": [
+    "Maximilian Schreiner"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "business",
+    "llm"
+   ],
+   "score": 40,
+   "id": "9af6a3fdaffd"
+  },
+  {
+   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+   "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-04T10:17:36+00:00",
+   "excerpt": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang. The article Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "multimodal"
+   ],
+   "score": 40,
+   "id": "c8cac8eabcaf"
   },
   {
    "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
@@ -567,6 +816,30 @@
    "id": "2df07c795cbe"
   },
   {
+   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+   "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-04T17:56:52+00:00",
+   "excerpt": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015 appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 35,
+   "id": "1c7ba3f6968a"
+  },
+  {
    "title": "Seeing the future with enterprise AI",
    "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
    "source_id": "mit-news-ai",
@@ -613,6 +886,193 @@
    ],
    "score": 35,
    "id": "58edbbef3d64"
+  },
+  {
+   "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+   "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-04T19:11:44+00:00",
+   "excerpt": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects. The article World's wealthiest investors are putting AI at the center of their riskiest future bets appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 30,
+   "id": "999687d4a766"
+  },
+  {
+   "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+   "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-04T16:37:31+00:00",
+   "excerpt": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "open-source",
+    "science"
+   ],
+   "score": 30,
+   "id": "81a29a6ce332"
+  },
+  {
+   "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+   "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-04T15:18:53+00:00",
+   "excerpt": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 30,
+   "id": "71cb74184da9"
+  },
+  {
+   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+   "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-04T12:21:26+00:00",
+   "excerpt": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and Germany’s BSI have warned that AI could put current encryption systems at risk, and tech companies including Anthropic, OpenAI, and Microsoft support the transition. The article Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings appeared first on The…",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 30,
+   "id": "d75a151fb41d"
+  },
+  {
+   "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+   "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-04T11:38:39+00:00",
+   "excerpt": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is error-prone. The article Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform appeared first on The Decoder .",
+   "authors": [
+    "Manuel Uth"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 30,
+   "id": "0b2713b1e3f4"
+  },
+  {
+   "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+   "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-04T11:27:36+00:00",
+   "excerpt": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause their research and limit future work to small teams. The article Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography appeared first on The Decoder .",
+   "authors": [
+    "Maximilian Schreiner"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 30,
+   "id": "9ec6c79df9c5"
+  },
+  {
+   "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+   "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-04T10:50:28+00:00",
+   "excerpt": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "open-source",
+    "multimodal",
+    "llm"
+   ],
+   "score": 30,
+   "id": "d6d5c3ba5ca6"
+  },
+  {
+   "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+   "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-04T08:17:08+00:00",
+   "excerpt": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "science",
+    "open-source"
+   ],
+   "score": 30,
+   "id": "62920c3b5bd5"
   },
   {
    "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
@@ -1441,6 +1901,6 @@
    "id": "08d12eddf028"
   }
  ],
- "generated_at": "2026-12-04T05:56:12.673047+00:00",
+ "generated_at": "2026-12-04T22:43:17.063877+00:00",
  "llm": "none"
 }
