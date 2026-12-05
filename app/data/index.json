@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T14:20:26.376341+00:00",
+ "generated_at": "2026-12-05T22:27:55.185816+00:00",
  "llm": "none",
  "days": [
   {
    "date": "2026-12-05",
-   "count": 13
+   "count": 24
   },
   {
    "date": "2026-12-04",
@@ -152,9 +152,9 @@
   "evals": "Évaluation et benchmarks"
  },
  "sources": {
-  "openai": "ok (1446)",
+  "openai": "ok (1447)",
   "deepmind": "ok (100)",
-  "anthropic": "ok (291)",
+  "anthropic": "ok (292)",
   "mistral": "ok (100)",
   "huggingface-blog": "ok (928)",
   "mit-tech-review-ai": "ok (10)",
@@ -163,6 +163,6 @@
   "marktechpost": "ok (10)",
   "hf-daily-papers": "ok (30)",
   "arxiv": "ok (40)",
-  "hacker-news": "ok (13)"
+  "hacker-news": "ok (19)"
  }
 }
