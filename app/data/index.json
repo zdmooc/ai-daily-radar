@@ -1,7 +1,11 @@
 {
- "generated_at": "2026-12-06T22:28:27.385761+00:00",
+ "generated_at": "2026-12-07T16:58:03.031744+00:00",
  "llm": "none",
  "days": [
+  {
+   "date": "2026-12-07",
+   "count": 12
+  },
   {
    "date": "2026-12-06",
    "count": 13
@@ -160,13 +164,13 @@
   "deepmind": "ok (100)",
   "anthropic": "ok (292)",
   "mistral": "ok (100)",
-  "huggingface-blog": "ok (928)",
+  "huggingface-blog": "ok (929)",
   "mit-tech-review-ai": "ok (10)",
   "mit-news-ai": "ok (50)",
   "the-decoder": "ok (10)",
   "marktechpost": "ok (10)",
   "hf-daily-papers": "ok (30)",
   "arxiv": "ok (40)",
-  "hacker-news": "ok (15)"
+  "hacker-news": "ok (12)"
  }
 }
