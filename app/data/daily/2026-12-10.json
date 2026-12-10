@@ -1,0 +1,1555 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-09T09:00:00+00:00",
+   "excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50828791",
+   "engagement": 227,
+   "also_in": [
+    "Hacker News"
+   ],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 74,
+   "id": "e76431827bf2"
+  },
+  {
+   "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+   "url": "https://huggingface.co/papers/2612.13082",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can…",
+   "authors": [
+    "Hongjin Qian",
+    "Jingsong Gao",
+    "Lei Xiong",
+    "Yuyang Hu",
+    "Guanting Dong",
+    "Yutao Zhu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.13082",
+   "discussion_url": null,
+   "engagement": 32,
+   "also_in": [],
+   "arxiv_id": "2612.13082",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "llm",
+    "evals"
+   ],
+   "score": 59,
+   "id": "79247171d510"
+  },
+  {
+   "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+   "url": "https://huggingface.co/papers/2612.14240",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Pixel-level abilities let a multimodal large language model (MLLM) perceive and refer to image regions. SAMTok shows that two discrete tokens can represent an object, enabling an unchanged MLLM to learn region understanding and mask generation through next-token prediction. However, its tokenizer requires mask inputs, its training data provide limited dense grounded descriptions, and balancing region understanding with mask generation remains challenging. We present SAMTok-v2 with four significant improvements: (1) A flexible-prompt object tokenizer maps point, box, and mask prompts to a…",
+   "authors": [
+    "Haobo Yuan",
+    "Yueyi Sun",
+    "Yujing Wang",
+    "Ceyuan Yang",
+    "Haodong Duan",
+    "Xin Zhang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.14240",
+   "discussion_url": null,
+   "engagement": 23,
+   "also_in": [],
+   "arxiv_id": "2612.14240",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "multimodal"
+   ],
+   "score": 58,
+   "id": "61aeb207a5cf"
+  },
+  {
+   "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+   "url": "https://huggingface.co/papers/2612.13254",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce Spec2Repo to evaluate the ability of language models to generate…",
+   "authors": [
+    "Chuan Xiao",
+    "Zhengbo Jiao",
+    "Yiming Cheng",
+    "Juanxi Tian",
+    "Weiwei Xu",
+    "Bingxiang He"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.13254",
+   "discussion_url": null,
+   "engagement": 15,
+   "also_in": [],
+   "arxiv_id": "2612.13254",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "evals",
+    "code",
+    "agents"
+   ],
+   "score": 57,
+   "id": "1f827687dc39"
+  },
+  {
+   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+   "url": "https://huggingface.co/papers/2612.15097",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into…",
+   "authors": [
+    "Junjie Zhou",
+    "Ke Mei",
+    "Lei Li",
+    "Tianyi Wang",
+    "Qijie Wei",
+    "Guanyou He"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15097",
+   "discussion_url": null,
+   "engagement": 11,
+   "also_in": [],
+   "arxiv_id": "2612.15097",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "rag",
+    "multimodal",
+    "safety"
+   ],
+   "score": 56,
+   "id": "7beab385553a"
+  },
+  {
+   "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+   "url": "https://huggingface.co/papers/2612.15352",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot…",
+   "authors": [
+    "Jiaji Deng",
+    "Hao Chen",
+    "Yue Wu",
+    "Zhaoyang Liu",
+    "Bolin Ding"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15352",
+   "discussion_url": null,
+   "engagement": 9,
+   "also_in": [],
+   "arxiv_id": "2612.15352",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "robotics",
+    "evals",
+    "agents"
+   ],
+   "score": 56,
+   "id": "6c3027b573a5"
+  },
+  {
+   "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+   "url": "https://huggingface.co/papers/2612.14355",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Vision-Language-Action (VLA) policies are fine-tuned to perform new tasks. However, fine-tuning for each newly encountered task incurs cumulative computational costs and task execution delays. Recent approaches thus enable In-Context Learning (ICL) in VLA policies through post-training, since pretrained VLA policies do not readily support ICL. Yet these approaches do not fully utilize demonstration information given as context, limiting task adaptation. To address this, we propose BRIDGE (Binding and Reconstruction for In-context Demonstration-Guided Execution), a post-training recipe that…",
+   "authors": [
+    "Taewook Kang",
+    "Minjae Lee",
+    "Minjae Lee",
+    "Jonghyun Choi"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.14355",
+   "discussion_url": null,
+   "engagement": 11,
+   "also_in": [],
+   "arxiv_id": "2612.14355",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "mlops"
+   ],
+   "score": 56,
+   "id": "9d5d20bf7118"
+  },
+  {
+   "title": "Exploring Visual Representations for World-Action Models",
+   "url": "https://huggingface.co/papers/2612.12528",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "In this paper, we study which visual representation a world-action model should use as its state, the space in which it predicts how a scene evolves and which actions to take. Specifically, we conduct a controlled study (VR4WAM) that varies only this space and trains more than 100 world-action models of the same architecture from scratch. We first compare single spaces, two reconstruction latents from video and image generators and four representation latents from pretrained encoders, and evaluate each in and out of domain: representation latents provide a better state, predominantly out of…",
+   "authors": [
+    "Jiacheng Dong",
+    "Lin-Zhuo Chen",
+    "Fangyi Xu",
+    "Jiayi Zhang",
+    "Yongkun Wen",
+    "Kecheng Zheng"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.12528",
+   "discussion_url": null,
+   "engagement": 15,
+   "also_in": [],
+   "arxiv_id": "2612.12528",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 52,
+   "id": "6fa11ed3261f"
+  },
+  {
+   "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+   "url": "https://huggingface.co/papers/2612.14021",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T16:56:12+00:00",
+   "excerpt": "Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenarios, have weak geometric consistency, and lack flexibility across robotics applications. We present RobotDLSS, a one-step diffusion renderer inspired by DLSS for video games. Given simulated images and a few reference real images of target scenes and objects, RobotDLSS synthesizes…",
+   "authors": [
+    "Xinyu Zhang",
+    "Tobias Jülg",
+    "Naman Shah",
+    "Max Argus",
+    "Jason Lee",
+    "Winson Han"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.14021",
+   "discussion_url": null,
+   "engagement": 2,
+   "also_in": [],
+   "arxiv_id": "2612.14021",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "robotics",
+    "multimodal"
+   ],
+   "score": 52,
+   "id": "7e8ba6328944"
+  },
+  {
+   "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+   "url": "https://huggingface.co/papers/2612.15482",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and…",
+   "authors": [
+    "Thao Nguyen",
+    "Viet Nguyen",
+    "Krishna Kumar Singh",
+    "Eli Shechtman",
+    "Alexei A. Efros",
+    "Yong Jae Lee"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15482",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.15482",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "agents",
+    "evals"
+   ],
+   "score": 51,
+   "id": "ec1333d70d82"
+  },
+  {
+   "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+   "url": "https://huggingface.co/papers/2612.15489",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without…",
+   "authors": [
+    "Thao Nguyen",
+    "Viet Nguyen",
+    "Krishna Kumar Singh",
+    "Eli Shechtman",
+    "Alexei A. Efros",
+    "Yong Jae Lee"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15489",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.15489",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "multimodal"
+   ],
+   "score": 51,
+   "id": "f4f3ea5cf8a3"
+  },
+  {
+   "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+   "url": "https://huggingface.co/papers/2612.14271",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free space and surfaces (e.g., \"the space behind the sofa\"), which are crucial for search, cleaning, and object placement tasks. The few methods for free-space grounding predict points in a single image, thus failing to reason beyond occlusions. We present FreeGround, a multi-modal large language model that unifies grounding of free space, surfaces, and objects in 3D from multi-view…",
+   "authors": [
+    "Omar Alama",
+    "Rajesh Padgilwar",
+    "Anthony Tan",
+    "Omid Alizadeh",
+    "Sebastian Scherer",
+    "Luca Carlone"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.14271",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.14271",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "robotics",
+    "llm"
+   ],
+   "score": 51,
+   "id": "1ad439730901"
+  },
+  {
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-09T18:24:12+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50826435",
+   "engagement": 388,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 50,
+   "id": "ea44eb69e4ac"
+  },
+  {
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-09T18:00:00+00:00",
+   "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 50,
+   "id": "550e879ddd76"
+  },
+  {
+   "title": "How Predictable Is Expert Routing in MoE Models?",
+   "url": "https://huggingface.co/papers/2612.13265",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T09:26:19+00:00",
+   "excerpt": "Mixture-of-Experts (MoE) models have pushed the frontier of open language models by scaling parameters without scaling per-token compute. Many parts of an MoE system need to know which experts a token will use before the router selects them, from loading experts held in slower memory to balancing expert load and speculating on future tokens. This raises a basic question: how much of a model's future computation is already decided by its past? We formalize this question in a unified framework that extends routing prediction from the current token to future decoding steps, and we measure how…",
+   "authors": [
+    "Daize Dong",
+    "Ximeng Sun",
+    "Shwai He",
+    "Huanwei Di",
+    "Ang Li",
+    "Hongyi Wang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.13265",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.13265",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra",
+    "business"
+   ],
+   "score": 50,
+   "id": "5aad23907aa7"
+  },
+  {
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-09T21:50:25+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50829443",
+   "engagement": 103,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 47,
+   "id": "7f620094f3e0"
+  },
+  {
+   "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+   "url": "https://huggingface.co/papers/2612.15486",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabling fine-grained high-resolution reconstruction. Our core innovation is to decouple high-resolution…",
+   "authors": [
+    "Jisang Han",
+    "Pedro Vélez",
+    "Mehdi S. M. Sajjadi",
+    "Seungryong Kim",
+    "Thiemo Alldieck"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15486",
+   "discussion_url": null,
+   "engagement": 13,
+   "also_in": [],
+   "arxiv_id": "2612.15486",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 46,
+   "id": "ce5b8e9d7146"
+  },
+  {
+   "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+   "url": "https://huggingface.co/papers/2612.14317",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Speech generators are usually built on representations chosen for how faithfully they reconstruct audio: acoustic codec tokens or semantic speech tokens. We argue for a second criterion: how close a generator trained under a fixed budget gets to the representation's own reconstruction reference, which we call writability. We train the same 350M autoregressive talker, with the same data, architecture, steps and audio exposure, to write ten targets. With reconstruction references within 0.4 CER points, the writability gap on long Chinese and English replies is +0.4-0.8 points for the audio…",
+   "authors": [
+    "Jie Jin",
+    "Ziyin Ma",
+    "Min Yin",
+    "Jinyu Chen",
+    "Haigang Song",
+    "Zhaoyi Zhang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.14317",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.14317",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 46,
+   "id": "62a200942445"
+  },
+  {
+   "title": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
+   "url": "https://huggingface.co/papers/2612.14085",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T18:22:02+00:00",
+   "excerpt": "Multi-turn image editing requires each new edit to follow its instruction while preserving earlier modifications and unrelated image content. However, unintended changes can accumulate as models repeatedly edit their own outputs, leading to progressive visual drift over long editing sequences. We introduce ReCAST, which combines high-fidelity multi-turn editing trajectories with sequential resampling to address this challenge. We construct a dataset of up to 10-turn editing trajectories from real-world images, combining pixel-preserving local edits with quality-verified global transformations…",
+   "authors": [
+    "Dahye Kim",
+    "Ding Liu",
+    "Yilin Wang",
+    "Xiaohang Zhan",
+    "Eli Shechtman",
+    "Zhe Lin"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.14085",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.14085",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 46,
+   "id": "d5a7b96816da"
+  },
+  {
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "source_id": "huggingface-blog",
+   "source_name": "Hugging Face Blog",
+   "category": "news",
+   "published": "2026-12-09T19:14:53+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 45,
+   "id": "4fd2cc89ad01"
+  },
+  {
+   "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+   "url": "https://huggingface.co/papers/2612.14234",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Vision-language-action (VLA) policies follow instructions reliably on training scenes. However, given a new instruction in a familiar scene, a frozen policy often starts toward the named object and drifts back to the side its training prior prefers in closed loop. On two mugs differing only in color, π_{0.5} aims its first action at the named mug on every start, yet picks it in only half of episodes, failing on the same side as visual feedback overwhelms the language cue. Probing nine VLA families, we find two regimes: instruction-infused (Type A) models carry language features into the image…",
+   "authors": [
+    "Yu-Fan Lin",
+    "Chih-Chung Hsu",
+    "Xin Li",
+    "Ming-Ching Chang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.14234",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.14234",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 45,
+   "id": "085dc4b8b87d"
+  },
+  {
+   "title": "Proofs for Free",
+   "url": "https://elm-lang.org/news/proofs-for-free",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-09T18:22:51+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50826406",
+   "engagement": 196,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 43,
+   "id": "f9f30098e3a7"
+  },
+  {
+   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+   "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+   "source_id": "mit-news-ai",
+   "source_name": "MIT News — IA",
+   "category": "news",
+   "published": "2026-12-10T05:00:00+00:00",
+   "excerpt": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+   "authors": [
+    "Adam Zewe | MIT News"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "robotics"
+   ],
+   "score": 35,
+   "id": "2443fe47d4ad"
+  },
+  {
+   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+   "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-09T20:27:00+00:00",
+   "excerpt": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent. Those rates are probably too low for routine use, and OpenAI acknowledges a trade-off between reliable detection and text quality. The article OpenAI's ChatGPT text watermark is too unreliable for everyday use appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 35,
+   "id": "a1ac1d500978"
+  },
+  {
+   "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+   "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-10T04:21:02+00:00",
+   "excerpt": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra",
+    "agents"
+   ],
+   "score": 30,
+   "id": "0424f86e994d"
+  },
+  {
+   "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+   "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-09T23:43:06+00:00",
+   "excerpt": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "open-source"
+   ],
+   "score": 30,
+   "id": "a472c50707fe"
+  },
+  {
+   "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+   "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+   "source_id": "mit-news-ai",
+   "source_name": "MIT News — IA",
+   "category": "news",
+   "published": "2026-12-09T22:15:00+00:00",
+   "excerpt": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
+   "authors": [
+    "Stefanie Koperniak | Institute for Data, Systems, and Society"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 30,
+   "id": "952bc51ddad6"
+  },
+  {
+   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-09T19:14:55+00:00",
+   "excerpt": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies. The article The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time appeared first on The Decoder .",
+   "authors": [
+    "Manuel Uth"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 30,
+   "id": "f4133de2433e"
+  },
+  {
+   "title": "On the science of autonomous research and discovery I",
+   "url": "https://arxiv.org/abs/2612.15488",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:59:03+00:00",
+   "excerpt": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on…",
+   "authors": [
+    "Tianze Jiang",
+    "Dayal Singh Kalra",
+    "Dhruva Karkada",
+    "Ethan Lake",
+    "Noam Levi",
+    "Boris Shigida"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15488",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15488",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "science"
+   ],
+   "score": 30,
+   "id": "881323b76905"
+  },
+  {
+   "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+   "url": "https://arxiv.org/abs/2612.15487",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:58:34+00:00",
+   "excerpt": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspect, and can overlook small misalignments. In refinement, it predicts numerical values, such as…",
+   "authors": [
+    "Congrong Xu",
+    "Siyuan Bian",
+    "Jun Gao"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15487",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15487",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "multimodal",
+    "llm"
+   ],
+   "score": 30,
+   "id": "cedba9d1f99b"
+  },
+  {
+   "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+   "url": "https://arxiv.org/abs/2612.15475",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:54:52+00:00",
+   "excerpt": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Testing active-parameter pruned open-weight models to gather ground truth regarding power draw and latency; 2) Mapping closed- and open-weight models to find the closest proxy architectures; 3)…",
+   "authors": [
+    "Nidhal Jegham",
+    "Chan Young Koh",
+    "Boris Gamazaychikov",
+    "Sasha Luccioni"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15475",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15475",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra",
+    "open-source"
+   ],
+   "score": 30,
+   "id": "5dba2421b500"
+  },
+  {
+   "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+   "url": "https://arxiv.org/abs/2612.15470",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:51:44+00:00",
+   "excerpt": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn…",
+   "authors": [
+    "Xvyuan Liu",
+    "Honglin Zhang",
+    "Zhiheng Zheng",
+    "Zhaolu Wang",
+    "Zhuohang Li",
+    "Jingbo Xu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15470",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15470",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "robotics",
+    "code",
+    "multimodal"
+   ],
+   "score": 30,
+   "id": "a2c888a92285"
+  },
+  {
+   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+   "url": "https://arxiv.org/abs/2612.15467",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:50:22+00:00",
+   "excerpt": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence…",
+   "authors": [
+    "Yongjun He",
+    "Boran Han",
+    "Annan Yu",
+    "Yu Huang",
+    "Xiyuan Zhang",
+    "Bernie Wang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15467",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15467",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "mlops",
+    "llm",
+    "infra"
+   ],
+   "score": 30,
+   "id": "439bdc5ab65b"
+  },
+  {
+   "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+   "url": "https://arxiv.org/abs/2612.15449",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:43:20+00:00",
+   "excerpt": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First, a reconfigurable chunk interconnect supports variable vector dimensions with multiple connection configurations, reducing transmission-gate count by 79.2% versus all-to-all connection for 16 CAM chunks with 4 max connection per row. Second, a top-1 selection…",
+   "authors": [
+    "Md Mizanur Rahaman Nayan",
+    "Azad J Naeemi"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15449",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15449",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "infra"
+   ],
+   "score": 30,
+   "id": "66490a0e0ac9"
+  },
+  {
+   "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+   "url": "https://arxiv.org/abs/2612.15424",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:24:07+00:00",
+   "excerpt": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and…",
+   "authors": [
+    "Yuanhao Ban",
+    "Hengguang Zhou",
+    "Jiaqi Feng",
+    "Xiaohuan Pei",
+    "Justin Cui",
+    "Cho-Jui Hsieh"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15424",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15424",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "agents",
+    "robotics"
+   ],
+   "score": 30,
+   "id": "2022b242fea4"
+  },
+  {
+   "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+   "url": "https://arxiv.org/abs/2612.15411",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:15:47+00:00",
+   "excerpt": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from historical correlations: a promotion timed around a holiday can look more effective than it really was. We present a framework that couples causal inference with a conversational agent, so a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and…",
+   "authors": [
+    "Sourish Dey"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15411",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15411",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "llm",
+    "infra"
+   ],
+   "score": 30,
+   "id": "b2b00ef7652a"
+  },
+  {
+   "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+   "url": "https://arxiv.org/abs/2612.15402",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:11:18+00:00",
+   "excerpt": "Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and differences in middle-layer representations. Common alignment objectives, such as distance-based and contrastive losses, reward complete match between the representations of parallel sentences without explicitly distinguishing task-relevant differences from language identity. In a controlled steering…",
+   "authors": [
+    "Ruoxi Liu",
+    "Philipp Koehn"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15402",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15402",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "safety",
+    "llm"
+   ],
+   "score": 30,
+   "id": "66a308658530"
+  },
+  {
+   "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+   "url": "https://arxiv.org/abs/2612.15395",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:06:25+00:00",
+   "excerpt": "Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gemma, about 1B parameters) stop answering ten of the hundred invented facts it was trained on, using a limited budget of forward passes to check its work. The second agent receives the edited checkpoint and the same forward-pass budget, and is not told what was hidden. It restored the facts in 10 of 13…",
+   "authors": [
+    "Avinash Goutham Aluguvelly"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15395",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15395",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "code",
+    "llm"
+   ],
+   "score": 30,
+   "id": "9902dfd42000"
+  },
+  {
+   "title": "How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition",
+   "url": "https://arxiv.org/abs/2612.15384",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T17:54:42+00:00",
+   "excerpt": "Partial spoof detection is harder than full-utterance detection because only a small part of the signal is manipulated. At the same time, the rest stays bonafide, so a detector needs to decide both whether an utterance is manipulated and where it happens. Existing systems do well on PartialSpoof, but newer datasets use more realistic attacks (LLM-guided word replacement, modern multilingual TTS, neural speech editing), so it is unclear whether cues learned from older attacks still transfer or whether different architectures fail in different ways. We audit three representative localization…",
+   "authors": [
+    "Yash Sukhdeve",
+    "Ajan Ahmed",
+    "Masudul H. Imtiaz"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15384",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15384",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "llm"
+   ],
+   "score": 30,
+   "id": "d091dae1f875"
+  },
+  {
+   "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+   "url": "https://arxiv.org/abs/2612.15379",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T17:52:40+00:00",
+   "excerpt": "The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floating-point (FP4) formats, has emerged as an effective approach for reducing memory and computational costs while maintaining high model accuracy. However, the fault resilience of FP4-quantized LLMs remains largely unexplored. Existing mitigation techniques, such as Error-Correcting Codes (ECCs), incur substantial storage and energy overheads that diminish the benefits of FP4…",
+   "authors": [
+    "Swastik Bhattacharya",
+    "Dipali Jain",
+    "Amisha Srivastava",
+    "Shamik Kundu",
+    "Sanjay Das",
+    "Samit Shahnawaz Miftah"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15379",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15379",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra",
+    "safety",
+    "mlops"
+   ],
+   "score": 30,
+   "id": "f87520a32159"
+  },
+  {
+   "title": "SpectroBench: Can Vision-Language Models Read and Draw Voice?",
+   "url": "https://arxiv.org/abs/2612.15377",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T17:51:22+00:00",
+   "excerpt": "Vision-language models, or VLMs, now do far more than describe images. They draw pictures and are starting to generate video. We ask whether this visual skill extends to a signal that is normally heard rather than seen, audio. Any audio clip can be turned into a picture called a spectrogram. Time runs from left to right, pitch runs from bottom to top, and loud parts are dark, so every speech sound leaves its own recognizable mark. We introduce SpectroBench, a benchmark of 500 items that tests two abilities, Read and Draw. In Read, a VLM sees only such a spectrogram and must say what was…",
+   "authors": [
+    "Jie Chu",
+    "Ying Wen",
+    "Muning Wen"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15377",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15377",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "evals"
+   ],
+   "score": 30,
+   "id": "b060dd0311f9"
+  },
+  {
+   "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+   "url": "https://arxiv.org/abs/2612.15369",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T17:46:54+00:00",
+   "excerpt": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. The…",
+   "authors": [
+    "Di Zhu",
+    "Zihan Chen",
+    "Lei Nico Zheng"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15369",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15369",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "llm",
+    "infra"
+   ],
+   "score": 30,
+   "id": "19731d65e5d4"
+  },
+  {
+   "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+   "url": "https://arxiv.org/abs/2612.15367",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T17:45:27+00:00",
+   "excerpt": "Long-horizon agents must decide what to retain before they know which parts of an evolving trajectory will matter. Existing long-context and memory evaluations often reveal the query during evidence selection or score only the final outcome, making it difficult to distinguish state unavailability, failed readout, and incorrect state-to-action execution. We introduce CATCH (Counterfactual Assessment of Trajectory Context Handling), an access-aware benchmark that tests whether a context-management route preserves the multi-event state needed for a later action. In its core suite, CATCH-Compose…",
+   "authors": [
+    "Jinhao Chen",
+    "Xinyu Li",
+    "Qinyi Jiang",
+    "Tianyu Wo"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15367",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15367",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "evals"
+   ],
+   "score": 30,
+   "id": "80414d47a4f0"
+  },
+  {
+   "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+   "url": "https://arxiv.org/abs/2612.15466",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:50:10+00:00",
+   "excerpt": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate. We propose the $D^2$ Test (Demonstration and Diversification), which…",
+   "authors": [
+    "Hongzhou Lin",
+    "Mikhail Belkin"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15466",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15466",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 25,
+   "id": "2287d7e1e0da"
+  },
+  {
+   "title": "Can Language Models Learn from Failures Alone at Test Time?",
+   "url": "https://arxiv.org/abs/2612.15433",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:33:24+00:00",
+   "excerpt": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward. This paper asks: how far can test-time training go when learning only from failures, without such fine-grained feedback? We adapt a range of existing optimization methods to this regime and propose Controlled Redistribution (CoRed), which treats failure-only TTT as…",
+   "authors": [
+    "Songtao Wang",
+    "Quang Hieu Pham",
+    "Xi Ye"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15433",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15433",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 25,
+   "id": "5ab3d5665313"
+  },
+  {
+   "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+   "url": "https://arxiv.org/abs/2612.15428",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:29:36+00:00",
+   "excerpt": "Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a promising alternative that preserves diversity by training a velocity policy to imitate the teacher along student-generated trajectories, yet it still lags behind DMD in visual quality, especially at 2 NFE. In this work, we show that this gap stems from state-dependent teacher reliability: while $π$-Flow queries the teacher at student-generated states, a diffusion teacher is reliable…",
+   "authors": [
+    "Yong-Hyun Park",
+    "Guande He",
+    "Jiatao Gu",
+    "Xun Huang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15428",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15428",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 25,
+   "id": "b9d30cb32be1"
+  },
+  {
+   "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+   "url": "https://arxiv.org/abs/2612.15426",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:27:21+00:00",
+   "excerpt": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from multiple sources, including sparse views, occlusions, and optimization effects. Existing uncertainty methods provide a variety of scores, but are often designed around particular sources of error or downstream applications. We instead propose conformal prediction as a flexible and unifying approach for calibrating such scores in the predictive image space, where ground-truth views are available. Our…",
+   "authors": [
+    "Melis Ocal",
+    "Alexander Timans",
+    "Putri A. van der Linden",
+    "Christian A. Naesseth",
+    "Eric Nalisnick",
+    "Sezer Karaoglu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15426",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15426",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 25,
+   "id": "7e9c82a0075d"
+  },
+  {
+   "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+   "url": "https://arxiv.org/abs/2612.15419",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:22:03+00:00",
+   "excerpt": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's friend cue may contribute. Judge-derived sensitivity does not detectably decrease in Telugu or Kannada (Telugu is exploratory), and increases in Hindi under both LLM judges. The predicted ordering by romanized volume reverses under the primary judge only. Urdu…",
+   "authors": [
+    "Madhu Sudhan Rao Beesetty",
+    "Surbhi Sharma",
+    "Deepa Batlahalli Shivanna"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15419",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15419",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 25,
+   "id": "233f03b9b00a"
+  },
+  {
+   "title": "A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning",
+   "url": "https://arxiv.org/abs/2612.15417",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:19:53+00:00",
+   "excerpt": "Numerical simulations represent physical quantities as spatial fields, whose analysis often requires retrieving values and comparing different locations or regions. Large language models (LLMs) offer a natural-language interface for such queries, but connecting their token-based computation to numerical fields requires preserving both scalar values and spatial relationships. We introduce a spatially structured interface that enables a frozen LLM to answer natural-language questions about single-variable, two-dimensional numerical fields. The interface partitions each field into rectangular…",
+   "authors": [
+    "Yixuan Wang",
+    "Yujie Tang",
+    "Guannan He"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15417",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15417",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 25,
+   "id": "97d46ee27e90"
+  },
+  {
+   "title": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
+   "url": "https://arxiv.org/abs/2612.15405",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:13:21+00:00",
+   "excerpt": "Wireless physical neural networks (WPNNs) exploit wireless propagation to perform neural computations directly in the analog domain. However, the fundamental interplay between physical channel programmability, neural network emulation fidelity, and inference reliability remains poorly understood. This letter investigates a reconfigurable intelligent surface (RIS)-assisted WPNN incorporating analog nonlinear activation. We formulate an input-aware emulation problem and characterize the fundamental limitations imposed by finite RIS size and phase-only control. We establish a necessary condition…",
+   "authors": [
+    "Mohamed Seif",
+    "Radwa Sultan"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15405",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15405",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 25,
+   "id": "85adf49eede8"
+  },
+  {
+   "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+   "url": "https://arxiv.org/abs/2612.15396",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:06:55+00:00",
+   "excerpt": "Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start model in which the reasoning language is a per-request controllable parameter at inference time. We show that very little is needed: we sample ${\\sim}$4,000 unique prompts from the parallel ReasonXL corpus (5 languages), expand them into all 25 combinations of five prompt ${\\times}$ five reasoning…",
+   "authors": [
+    "Luis Vasquez-Reina"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15396",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15396",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 25,
+   "id": "729fa1e6e844"
+  },
+  {
+   "title": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
+   "url": "https://arxiv.org/abs/2612.15391",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:00:19+00:00",
+   "excerpt": "Prototypical networks classify a query by its distance to class prototypes, the mean embeddings of a few support examples. Because the embedding is updated after every training episode, each prototype traces a trajectory through the embedding space, and we observe that these trajectories wander rather than settle: projected onto their principal components they form long, looping and jagged paths, so the class centers and the decision boundaries between them keep moving throughout training. We explain this behavior by modeling the prototype dynamics as a stochastic differential equation driven…",
+   "authors": [
+    "Mohammed Ayalew Belay",
+    "Amirshayan Haghipour"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15391",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15391",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "rag"
+   ],
+   "score": 25,
+   "id": "5a751e790332"
+  },
+  {
+   "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+   "url": "https://arxiv.org/abs/2612.15388",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T17:57:29+00:00",
+   "excerpt": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI address these failures by pairing LLMs with explicit representations and symbolic reasoning, and have achieved strong results in domains from law to planning and optimization. We present \\cog, an open Python framework that builds on these successes to provide an \\emph{integrative} agent…",
+   "authors": [
+    "Shiwali Mohan",
+    "Nate Derbinsky"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15388",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15388",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents"
+   ],
+   "score": 25,
+   "id": "4892ec682f67"
+  },
+  {
+   "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+   "url": "https://arxiv.org/abs/2612.15491",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:59:52+00:00",
+   "excerpt": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL…",
+   "authors": [
+    "Yunjae Won",
+    "Hyeonbin Hwang",
+    "Minjoon Seo",
+    "Seong Joon Oh"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15491",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15491",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "793c06198c94"
+  },
+  {
+   "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+   "url": "https://arxiv.org/abs/2612.15448",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:42:44+00:00",
+   "excerpt": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search mechanisms. A key challenge in learning generalizable search strategies for CMOPs is that complex interactions between objectives and constraints require dynamically balancing feasibility, convergence, and diversity across different problems and search stages…",
+   "authors": [
+    "Weibo Gao",
+    "Xingyu Wu",
+    "Kay Chen Tan"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15448",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15448",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "e7825ffadc29"
+  },
+  {
+   "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+   "url": "https://arxiv.org/abs/2612.15445",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:40:59+00:00",
+   "excerpt": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for…",
+   "authors": [
+    "Yuxiao Qu",
+    "David Acuna",
+    "Jan Kautz",
+    "Ruslan Salakhutdinov",
+    "Aviral Kumar"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15445",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15445",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "c2e4bfd4e159"
+  },
+  {
+   "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+   "url": "https://arxiv.org/abs/2612.15423",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T18:23:06+00:00",
+   "excerpt": "We analyze the feature matrix of a two-layer network in the proportional regime after one gradient step with weight decay, under both NTK and mean-field scaling, for Gaussian inputs whose covariance has an anisotropic, possibly ill-conditioned bulk plus a rank-one spike. Replacing the activation by a fixed-degree generalized Hermite truncation, we use Wick products to decompose the trained feature matrix into a bulk term plus a polynomial of low-rank terms, up to $o(\\sqrt{n})$ operator-norm error. This correction consists of pure powers and mixed products of the input spike and the low-rank…",
+   "authors": [
+    "Ethan Young",
+    "Guido Montúfar",
+    "Rishi Sonthalia"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15423",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15423",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "6969eb1c70f2"
+  },
+  {
+   "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+   "url": "https://arxiv.org/abs/2612.15368",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-09T17:46:31+00:00",
+   "excerpt": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index, and hypergraph-guided training framework spanning 72 repository builds (17.24M declarations and 164.3M proof-premise records). We construct frozen whole-paper splits (train, val, test, and…",
+   "authors": [
+    "Lin Yao"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.15368",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.15368",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "37cabf8a0916"
+  }
+ ],
+ "generated_at": "2026-12-10T05:56:09.305942+00:00",
+ "llm": "none"
+}
