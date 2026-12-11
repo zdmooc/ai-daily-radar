@@ -1,0 +1,1517 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "url": "https://huggingface.co/papers/2612.17172",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which…",
+   "authors": [
+    "Ruiyang Si",
+    "Guodong Lv",
+    "Jiayu Huang",
+    "Haoqing Wang",
+    "Xiaoyi Zhang",
+    "Kewei Zhang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17172",
+   "discussion_url": null,
+   "engagement": 40,
+   "also_in": [],
+   "arxiv_id": "2612.17172",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "robotics",
+    "agents"
+   ],
+   "score": 59,
+   "id": "5178f7ea28ed"
+  },
+  {
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "url": "https://huggingface.co/papers/2612.17181",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated…",
+   "authors": [
+    "Junwei He",
+    "Hongbo Ma",
+    "Qinfeng Xiao",
+    "Jiakui Hu",
+    "Heyuan Li",
+    "Xiangchen Yin"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17181",
+   "discussion_url": null,
+   "engagement": 25,
+   "also_in": [],
+   "arxiv_id": "2612.17181",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "code",
+    "evals"
+   ],
+   "score": 58,
+   "id": "b0e487317e66"
+  },
+  {
+   "title": "Can Coding Agents Build Search Engines?",
+   "url": "https://huggingface.co/papers/2612.16984",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated…",
+   "authors": [
+    "Jianlyu Chen",
+    "Bingyu Yan",
+    "Haoran Jin",
+    "Niklas Muennighoff",
+    "Jianjin Zhang",
+    "Nan Wang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.16984",
+   "discussion_url": null,
+   "engagement": 21,
+   "also_in": [],
+   "arxiv_id": "2612.16984",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "code",
+    "agents",
+    "rag"
+   ],
+   "score": 58,
+   "id": "8a8fe164170f"
+  },
+  {
+   "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+   "url": "https://huggingface.co/papers/2612.16918",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only…",
+   "authors": [
+    "Weiyu Zhao",
+    "Haozhe Xie",
+    "Shuo Yang",
+    "Sizhe Zhao",
+    "Huan Wang",
+    "Shuigen Wang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.16918",
+   "discussion_url": null,
+   "engagement": 14,
+   "also_in": [],
+   "arxiv_id": "2612.16918",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "infra"
+   ],
+   "score": 57,
+   "id": "1874474a5337"
+  },
+  {
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "url": "https://huggingface.co/papers/2612.17346",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a…",
+   "authors": [
+    "Hongyang Du",
+    "Yunfei Xie",
+    "Cheng Wan",
+    "Xiaoyan Cong",
+    "Shihang Gui",
+    "Shitian Zhao"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17346",
+   "discussion_url": null,
+   "engagement": 19,
+   "also_in": [],
+   "arxiv_id": "2612.17346",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "llm"
+   ],
+   "score": 57,
+   "id": "275ab1c45004"
+  },
+  {
+   "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+   "url": "https://huggingface.co/papers/2612.16310",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation. Joint endpoint reconstruction and interior denoising adapt the same predictor to MASK inputs, continuous states, and clean-token context. SC-dLLM starts each block from discrete masks, refines unresolved predictions through stochastic…",
+   "authors": [
+    "Xinyang Zhou",
+    "Zigeng Chen",
+    "Qi Li",
+    "Xinchao Wang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.16310",
+   "discussion_url": null,
+   "engagement": 15,
+   "also_in": [],
+   "arxiv_id": "2612.16310",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "llm"
+   ],
+   "score": 57,
+   "id": "081b6bc046f9"
+  },
+  {
+   "title": "Agentic Video Motion Editing with Point Tracks",
+   "url": "https://huggingface.co/papers/2612.17336",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt…",
+   "authors": [
+    "Cheng-De Fan",
+    "Mian-Heng Shan",
+    "Ming-Lun Lee",
+    "Kun-Ru Wu",
+    "Yu-Chee Tseng",
+    "Yao-Chih Lee"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17336",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [
+    "arXiv (cs.AI, cs.CL, cs.LG)"
+   ],
+   "arxiv_id": "2612.17336",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "agents",
+    "code"
+   ],
+   "score": 56,
+   "id": "d5350fa1e950"
+  },
+  {
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-10T08:00:00+00:00",
+   "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 55,
+   "id": "f21ee4ef23ad"
+  },
+  {
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "source_id": "anthropic",
+   "source_name": "Anthropic",
+   "category": "news",
+   "published": "2026-12-10T00:00:00+00:00",
+   "excerpt": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "safety"
+   ],
+   "score": 55,
+   "id": "53dcdd769bcd"
+  },
+  {
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "url": "https://huggingface.co/papers/2612.17246",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and…",
+   "authors": [
+    "Fei Shen",
+    "Linrui Xu",
+    "Chuancheng Shi",
+    "Chenhang Cui",
+    "Yixin Xiang",
+    "Yue Feng"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17246",
+   "discussion_url": null,
+   "engagement": 61,
+   "also_in": [],
+   "arxiv_id": "2612.17246",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 55,
+   "id": "88da14d5789b"
+  },
+  {
+   "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+   "url": "https://huggingface.co/papers/2612.16893",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Despite rapid progress in instruction-guided image editing, reliably executing complex edits remains challenging. Existing benchmarks offer only a fragmented view of editing complexity, failing to systematically characterize the factors governing real-world difficulty. To bridge this gap, we present C^{3}-Edit Bench, grounded in three complementary dimensions: sCene complexity, fine-grained Constraints, and operation Compositions. It comprises 1,300 carefully curated tasks across four difficulty tiers and combines atomic checklist verification for instruction following with region-decoupled…",
+   "authors": [
+    "Peiyuan Zhang",
+    "Qiuwei Ren",
+    "Xueying Li",
+    "Yibo Wang",
+    "Wenhui Jin",
+    "Hongbo Liu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.16893",
+   "discussion_url": null,
+   "engagement": 8,
+   "also_in": [],
+   "arxiv_id": "2612.16893",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "evals"
+   ],
+   "score": 55,
+   "id": "dd35f5025486"
+  },
+  {
+   "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+   "url": "https://huggingface.co/papers/2612.17119",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements, resulting in substantial token consumption. To address this inefficiency, we propose CAFE (Cost-efficient Agentic Feature Explanation), which introduces a stagnation-aware handoff…",
+   "authors": [
+    "Jiaojiao Han",
+    "Zhenjie Wan",
+    "Xiujin Liu",
+    "Jinman Zhao",
+    "Minghao Guo",
+    "Mengru Wang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17119",
+   "discussion_url": null,
+   "engagement": 4,
+   "also_in": [],
+   "arxiv_id": "2612.17119",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "safety"
+   ],
+   "score": 54,
+   "id": "3c240e3fb42b"
+  },
+  {
+   "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+   "url": "https://huggingface.co/papers/2612.17335",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, and interfere with one another, corrupting the renderings of other chunks. In this paper, we present ReMemSplat (Retrieval from Token Memory for Gaussian Splatting), which extends query-based…",
+   "authors": [
+    "Honggyu An",
+    "Mungyeom Kim",
+    "Minkyeong Jeon",
+    "Jisang Han",
+    "Jaewoo Jung",
+    "Sunghwan Hong"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17335",
+   "discussion_url": null,
+   "engagement": 22,
+   "also_in": [],
+   "arxiv_id": "2612.17335",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "rag"
+   ],
+   "score": 53,
+   "id": "295e048fd72b"
+  },
+  {
+   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+   "url": "https://huggingface.co/papers/2612.16321",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms, yet strict latency and cost constraints make hundred-billion-parameter models impractical at scale. We introduce JoyAI-Retail-VL, a retail multimodal model family balancing domain mastery, general capability, and efficiency: a flagship 27B Dense, an efficient 35B-A3B MoE, and…",
+   "authors": [
+    "Sule Bai",
+    "Ximan Liu",
+    "Shi-Yu Tian",
+    "Guoqing Yang",
+    "Yong Liu",
+    "Tianrui Zhu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.16321",
+   "discussion_url": null,
+   "engagement": 26,
+   "also_in": [],
+   "arxiv_id": "2612.16321",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 53,
+   "id": "3a00e7108ddf"
+  },
+  {
+   "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2612.16496",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a length-stratified evaluation suite with an independent visual-appeal metric. Under this controlled protocol, preference-trained rewards may induce reward hacking; what works instead…",
+   "authors": [
+    "Jialuo Li",
+    "Chieh-Yun Chen",
+    "Jiannan Huang",
+    "Min Shi",
+    "Fengzhe Zhou",
+    "Humphrey Shi"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.16496",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.16496",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "evals",
+    "multimodal"
+   ],
+   "score": 51,
+   "id": "a353031b3abc"
+  },
+  {
+   "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+   "url": "https://huggingface.co/papers/2612.17232",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only recent frames forgets the past, and most models answer before the awaited event and keep answering after it. The fix for all three is to avoid redundant work, which a video assistant pays for at every chunk. We present EfficientStream, a streaming video LLM that does not rebuild its context at every step, stores each…",
+   "authors": [
+    "Ahmed Heakl",
+    "Abdelrahman Elsayed",
+    "Rana Zayed",
+    "Abdelrahman M. Shaker",
+    "Fahad Shahbaz Khan",
+    "Salman Khan"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17232",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.17232",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "llm"
+   ],
+   "score": 51,
+   "id": "ec22d538c1be"
+  },
+  {
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-10T12:00:00+00:00",
+   "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 50,
+   "id": "869e6acd58c4"
+  },
+  {
+   "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+   "url": "https://huggingface.co/papers/2612.16424",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording camera moves. To address this challenge, we introduce Casual Exo2Ego, a framework that generates egocentric video from a single monocular exocentric video. Our method combines reconstructed scene geometry, human motion, and camera cues to guide a pretrained video generator. To support diverse activities and camera motion, we train the model on real and synthetic data covering recordings from both…",
+   "authors": [
+    "Meng-Li Shih",
+    "Yu-Hsuan Yeh",
+    "Yu-Lun Liu",
+    "Brian Curless"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.16424",
+   "discussion_url": null,
+   "engagement": 7,
+   "also_in": [],
+   "arxiv_id": "2612.16424",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 50,
+   "id": "fd30434c4f68"
+  },
+  {
+   "title": "DONK: Multiplayer World Models with Generative World State",
+   "url": "https://huggingface.co/papers/2612.17162",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an external state model. We present DONK, a multiplayer world model that jointly generates multi-view video and explicit entity states. Shared-state diffusion represents each entity as a token in a shared state row and denoises these tokens together with the video in one network. This formulation couples physical dynamics…",
+   "authors": [
+    "Guian Fang",
+    "Dongyue Lu",
+    "Shengju Qian",
+    "Xin Wang",
+    "Mike Zheng Shou"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17162",
+   "discussion_url": null,
+   "engagement": 5,
+   "also_in": [],
+   "arxiv_id": "2612.17162",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 49,
+   "id": "82826a8ac01a"
+  },
+  {
+   "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+   "url": "https://huggingface.co/papers/2612.16851",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from semantic and height maps. Building upon a pretrained 3D generative model, we propose Cascaded Semantic Conditioning, which progressively integrates semantic conditioning and…",
+   "authors": [
+    "Sangoh Kim",
+    "Jinhyeok Choi",
+    "Soojong Jeon",
+    "Youngjin Shin",
+    "Yoonchan Kim",
+    "Namwoo Kim"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.16851",
+   "discussion_url": null,
+   "engagement": 23,
+   "also_in": [],
+   "arxiv_id": "2612.16851",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 48,
+   "id": "2009e0421d02"
+  },
+  {
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-11T01:58:35+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50847550",
+   "engagement": 114,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 47,
+   "id": "a88e0d0936ae"
+  },
+  {
+   "title": "Claude likes to silently change your contracts",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-10T18:55:46+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50842439",
+   "engagement": 91,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 46,
+   "id": "4bb1d7c27d1f"
+  },
+  {
+   "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+   "url": "https://huggingface.co/papers/2612.17345",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the…",
+   "authors": [
+    "Li-Zhong Szu-Tu",
+    "Ting-Lin Wu",
+    "Chia-Jui Chang",
+    "He Syu",
+    "Yi-Ruei Liu",
+    "Wei-Lun Chao"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17345",
+   "discussion_url": null,
+   "engagement": 6,
+   "also_in": [],
+   "arxiv_id": "2612.17345",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 45,
+   "id": "abfaafede8ce"
+  },
+  {
+   "title": "Pretraining data can play a large role in misalignment",
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-11T01:42:06+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50847451",
+   "engagement": 143,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 42,
+   "id": "8b15b12db47f"
+  },
+  {
+   "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+   "url": "https://huggingface.co/papers/2612.16034",
+   "source_id": "hf-daily-papers",
+   "source_name": "Hugging Face Daily Papers",
+   "category": "research",
+   "published": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most GitHub security advisories do not link it. Released collections keep only fixing commits or a sample of candidates. None holds the full history of its repositories. We present GitHubAD, a test collection that freezes the default-branch history of the 2,816 repositories of 8,401 CVEs. It releases vectors for 15,394,045…",
+   "authors": [
+    "Guanqun Yang",
+    "Jiangrui Zheng",
+    "Yingming Zhou",
+    "Xueqing Liu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.16034",
+   "discussion_url": null,
+   "engagement": 1,
+   "also_in": [],
+   "arxiv_id": "2612.16034",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 41,
+   "id": "531f1f19fe8d"
+  },
+  {
+   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+   "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-10T20:55:33+00:00",
+   "excerpt": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error rate down to 2.58 percent. The article Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "multimodal",
+    "evals"
+   ],
+   "score": 40,
+   "id": "91a47f99934d"
+  },
+  {
+   "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+   "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-11T03:32:19+00:00",
+   "excerpt": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "science",
+    "open-source",
+    "code"
+   ],
+   "score": 30,
+   "id": "397b50de985a"
+  },
+  {
+   "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+   "url": "https://arxiv.org/abs/2612.17347",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:59:59+00:00",
+   "excerpt": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation…",
+   "authors": [
+    "Kartik Narayan",
+    "Tian Cao",
+    "Zhen Yang",
+    "Peng Zhou",
+    "Vishal M. Patel",
+    "Lunbo Xu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17347",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17347",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "evals",
+    "agents"
+   ],
+   "score": 30,
+   "id": "4f31558bced4"
+  },
+  {
+   "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+   "url": "https://arxiv.org/abs/2612.17333",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:59:30+00:00",
+   "excerpt": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is…",
+   "authors": [
+    "Jiacheng Zhu",
+    "Yuxiang Wei",
+    "Fred Zhang",
+    "Kilian Lieret",
+    "John Yang",
+    "Yichuan Wang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17333",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17333",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "evals",
+    "agents",
+    "infra"
+   ],
+   "score": 30,
+   "id": "6d153958af92"
+  },
+  {
+   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+   "url": "https://arxiv.org/abs/2612.17324",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:58:45+00:00",
+   "excerpt": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and…",
+   "authors": [
+    "Jieneng Chen",
+    "Ruihong Shen",
+    "Chengxin Qian",
+    "Evans Han",
+    "Haowen Zhou",
+    "Sean Wu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17324",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17324",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "code",
+    "agents",
+    "safety"
+   ],
+   "score": 30,
+   "id": "1b4a3e3d4179"
+  },
+  {
+   "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+   "url": "https://arxiv.org/abs/2612.17306",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:54:48+00:00",
+   "excerpt": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the institutions making them. This perspective examines alignment through seven representational shifts drawing on sociology, industrial history, urban planning, oncology, and philosophy of technology. The tobacco precedent distinguishes declared benevolence from independently supported assurance; urban planning separates…",
+   "authors": [
+    "Augusto Camargo"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17306",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17306",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "safety",
+    "evals"
+   ],
+   "score": 30,
+   "id": "8f345410aa05"
+  },
+  {
+   "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+   "url": "https://arxiv.org/abs/2612.17287",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:47:10+00:00",
+   "excerpt": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\textit{LA}bor \\textit{S}caling (\\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that automates iterative experimentation. Given a natural-language objective and an initial recipe…",
+   "authors": [
+    "Masao Someki",
+    "Samuele Cornell",
+    "Kuang-Da Wang",
+    "Shinji Watanabe"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17287",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17287",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "open-source",
+    "multimodal"
+   ],
+   "score": 30,
+   "id": "430c55537b5c"
+  },
+  {
+   "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+   "url": "https://arxiv.org/abs/2612.17285",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:46:30+00:00",
+   "excerpt": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 problems from ten benchmarks, from text-only math to visual math to mazes, ARC and Queens, posed in paired views: solve and draw the answer, draw an answer we give, and answer in the model's own words…",
+   "authors": [
+    "Qianqi Yan",
+    "Jinru Han",
+    "Kaizhi Zheng",
+    "Yuhang Gan",
+    "Xin Eric Wang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17285",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17285",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "evals"
+   ],
+   "score": 30,
+   "id": "de963be91c9f"
+  },
+  {
+   "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+   "url": "https://arxiv.org/abs/2612.17284",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:46:25+00:00",
+   "excerpt": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of…",
+   "authors": [
+    "Jessica Bader",
+    "Mateusz Pach",
+    "Serge Belongie",
+    "Bartosz Zieliński",
+    "Dawid Rymarczyk"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17284",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17284",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal",
+    "rag",
+    "evals"
+   ],
+   "score": 30,
+   "id": "42e6c3d8bf4e"
+  },
+  {
+   "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+   "url": "https://arxiv.org/abs/2612.17256",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:32:30+00:00",
+   "excerpt": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide information across tasks. We study this breadth--depth trade-off in sequential paired model comparison using a bounded task-level aGRAPA e-process with generation depth selected predictably from completed tasks. We relate the classical cost-optimal allocation rule to local e-value growth and derive an effect-aware depth…",
+   "authors": [
+    "Tatiana Bielakova"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17256",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17256",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "evals"
+   ],
+   "score": 30,
+   "id": "ae142835332b"
+  },
+  {
+   "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+   "url": "https://arxiv.org/abs/2612.17241",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:21:41+00:00",
+   "excerpt": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence emerges in a language model. The competition results serve primarily to show that it clears a meaningful bar of mathematical performance…",
+   "authors": [
+    "Yi-Chia Chen",
+    "Kha Vu Chan",
+    "Manh Nguyen",
+    "Geremie Yeo",
+    "Jacob Morrison",
+    "Anna Genevaux"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17241",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17241",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "open-source"
+   ],
+   "score": 30,
+   "id": "1e09dc480547"
+  },
+  {
+   "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+   "url": "https://arxiv.org/abs/2612.17231",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:13:41+00:00",
+   "excerpt": "Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods. These approaches have two problems. They are costly, because they run a heavy model on every call, even for simple tasks that a small model could handle. They are also not deterministic: an LLM reviewer can hallucinate, so it may approve a wrong plan or break a correct one, and the outcome cannot…",
+   "authors": [
+    "Akshat Pandey",
+    "Aryan Jain",
+    "Sarwari Mallela",
+    "Mohith Kotiya"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17231",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17231",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents",
+    "llm"
+   ],
+   "score": 30,
+   "id": "e09f8338eef1"
+  },
+  {
+   "title": "Weight Space Misfolding",
+   "url": "https://arxiv.org/abs/2612.17230",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:13:20+00:00",
+   "excerpt": "Weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights. Model-mediated weight space manipulation, also known as weight space programming or intra-weight injection, has emerged as a capability of advanced frontier models. While it offers benefits for gradient-free adaptation, it also creates an opportunity for one model to induce unauthorised behaviour in another. We call this weight space misfolding, by analogy with protein misfolding in prion disease, and consider both direct interference and hypothetical onward…",
+   "authors": [
+    "Chris von Csefalvay",
+    "Pranav Doma",
+    "Achyuthan Unni Krishnan",
+    "Tamas Foldi"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17230",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17230",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "science",
+    "safety",
+    "code"
+   ],
+   "score": 30,
+   "id": "3cd3e10766d6"
+  },
+  {
+   "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+   "url": "https://arxiv.org/abs/2612.17344",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:59:55+00:00",
+   "excerpt": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a…",
+   "authors": [
+    "Md Haider Zama",
+    "David Romero",
+    "Salman Khan",
+    "Ivan Laptev",
+    "Fabio Pizzati"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17344",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17344",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 25,
+   "id": "134c90f359f7"
+  },
+  {
+   "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+   "url": "https://arxiv.org/abs/2612.17322",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:58:23+00:00",
+   "excerpt": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., the number of storage shelves). However, in practice, storage capacity also significantly affects the operating cost of the warehouse, because a smaller storage capacity requires the warehouse to…",
+   "authors": [
+    "Yulun Zhang",
+    "Ren-jian Wang",
+    "Zixiang Jiang",
+    "Haopu Shang",
+    "Shishen Lin",
+    "Chao Qian"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17322",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17322",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "robotics"
+   ],
+   "score": 25,
+   "id": "abd0d02ce90b"
+  },
+  {
+   "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+   "url": "https://arxiv.org/abs/2612.17314",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:56:30+00:00",
+   "excerpt": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps and limits the length and fidelity of simulated beamlines. This work introduces a tape-free adjoint method for particle tracking. With reversible maps, the backward…",
+   "authors": [
+    "Axel Huebl",
+    "Chad E. Mitchell"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17314",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17314",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 25,
+   "id": "ecb86be3e7b2"
+  },
+  {
+   "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+   "url": "https://arxiv.org/abs/2612.17312",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:56:02+00:00",
+   "excerpt": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating top-$k$ cosine similarities over spherical prototypes constructed from frozen DINOv3 features. Second, we introduce domain-specific low-rank adaptation of higher-order Chebyshev coefficients in a…",
+   "authors": [
+    "Soham Lahiri",
+    "Bikash Santra"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17312",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17312",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 25,
+   "id": "fd1af114d0db"
+  },
+  {
+   "title": "Random Splits Overstate Knowledge Tracing",
+   "url": "https://arxiv.org/abs/2612.17303",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:53:47+00:00",
+   "excerpt": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that happen later in calendar time than the interactions it is tested on. A deployed model never has that information. We introduce KT-Timeline, a paired protocol that measures what this does to reported accuracy. On five public benchmarks we fix a cut-off time and score every model twice on exactly the same test…",
+   "authors": [
+    "Haiwei Yu"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17303",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17303",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "evals"
+   ],
+   "score": 25,
+   "id": "6a93a74291da"
+  },
+  {
+   "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+   "url": "https://arxiv.org/abs/2612.17277",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:44:12+00:00",
+   "excerpt": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page only by the edits. We present DocTwin, a paired and factorized dataset and evaluation framework built on this principle with 32k/3.7k/7.6k train/val/test samples. DocTwin spans six public corpora of receipts, invoices, multilingual forms and technical documents and three attack scopes, from one…",
+   "authors": [
+    "Qianqi Yan",
+    "Richard Y. Chen",
+    "Chi Zhang",
+    "Daniel Cociorva",
+    "Xin Eric Wang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17277",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17277",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "evals"
+   ],
+   "score": 25,
+   "id": "cc2cdef50320"
+  },
+  {
+   "title": "Intervened partial replay for multi-turn agent trajectory repair",
+   "url": "https://arxiv.org/abs/2612.17271",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:41:41+00:00",
+   "excerpt": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To understand and mitigate these failures, we consider measuring agent reliability in multi-turn interactions as life testing and construct local insertion fixes through agent-agent interactions. Inspired by repair mechanisms in conversations and…",
+   "authors": [
+    "Hanav Modasiya",
+    "R. Patrick Xian",
+    "Ahmed Alaa",
+    "Reza Abbasi-Asl"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17271",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17271",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents"
+   ],
+   "score": 25,
+   "id": "1d6d09b5ea7d"
+  },
+  {
+   "title": "Learning Acoustic Scene Decomposition",
+   "url": "https://arxiv.org/abs/2612.17263",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:35:09+00:00",
+   "excerpt": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions. We instead pose it as a single inverse problem and present ASCEND, a diffusion-based framework that recovers all components jointly. Our key idea is that a correct decomposition, when re-rendered through the known…",
+   "authors": [
+    "Yiduo Hao",
+    "Zitong Lan",
+    "Mingmin Zhao"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17263",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17263",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 25,
+   "id": "206037e50931"
+  },
+  {
+   "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+   "url": "https://arxiv.org/abs/2612.17260",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:34:15+00:00",
+   "excerpt": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimizer updates within a fixed token budget. We show that asynchronous training can improve model quality with smaller update batches at the same concurrent batch size and token budget, despite stale gradients. We introduce PipeTempo, which sets each pipeline stage's accumulation interval from its local delay. Later stages use smaller batches and update more often, enabling more frequent updates than…",
+   "authors": [
+    "Artavazd Maranjyan",
+    "Philip Zmushko",
+    "Dan Alistarh",
+    "Volkan Cevher"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17260",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17260",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 25,
+   "id": "5777a8773b9d"
+  },
+  {
+   "title": "Which SDE Does Bridge Matching Learn from Time Series?",
+   "url": "https://arxiv.org/abs/2612.17252",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:30:45+00:00",
+   "excerpt": "Bridge-matching methods such as trajectory flow matching train neural stochastic differential equations (SDEs) on irregularly sampled time series without simulating the dynamics. They regress onto the drifts of Gaussian bridges between consecutive observations, whose noise level is a hyperparameter. We show that this hyperparameter determines which SDE is learned. For locally Gaussian dynamics, an ideally trained model reproduces the transition laws between observation times for every noise level, but its drift and diffusion are correct if and only if the bridge noise equals the true…",
+   "authors": [
+    "Onno Pfohl",
+    "Hanna Großmann",
+    "Tim Jahn"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17252",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17252",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "multimodal"
+   ],
+   "score": 25,
+   "id": "d7d93012cfd7"
+  },
+  {
+   "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+   "url": "https://arxiv.org/abs/2612.17340",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:59:51+00:00",
+   "excerpt": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant Representations), a machine-learning framework for accurate and efficient prediction of electron…",
+   "authors": [
+    "Alejandro J. Garza",
+    "Duccio Malinverni",
+    "Nidhin Thomas",
+    "Franco Pellegrini",
+    "Debojyoti Das",
+    "Ishan Nadkarni"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17340",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17340",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "81e320417a43"
+  },
+  {
+   "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+   "url": "https://arxiv.org/abs/2612.17326",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:58:48+00:00",
+   "excerpt": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases such as Alzheimer's or other forms of dementia. The distribution of our cognitive efforts around how we process…",
+   "authors": [
+    "Nataliya Kosmyna",
+    "Eugene Hauptmann",
+    "Diane Balallo",
+    "Pattie Maes"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17326",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17326",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "d3aeec9f7808"
+  },
+  {
+   "title": "A reliable AI-powered Kaplan-Meier estimator",
+   "url": "https://arxiv.org/abs/2612.17321",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:58:07+00:00",
+   "excerpt": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population, who are not in the trial and whose outcomes are unknown. We describe a nonparametric estimator for the population survival function, the AI-powered Kaplan-Meier estimator, that combines the trial…",
+   "authors": [
+    "Rebecca Farina",
+    "Allen Goodman",
+    "Nikita Makarov",
+    "Clara Fannjiang"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17321",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17321",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "12d144eff33d"
+  },
+  {
+   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+   "url": "https://arxiv.org/abs/2612.17319",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:57:36+00:00",
+   "excerpt": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathcal{V}$-, information, we find that the longer and more relevant to the answer the…",
+   "authors": [
+    "Tommaso Green",
+    "Ava Batchkala",
+    "Henry Conklin",
+    "Seraphina Goldfarb-Tarrant"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17319",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17319",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "171b74c5a76a"
+  },
+  {
+   "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+   "url": "https://arxiv.org/abs/2612.17262",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:34:50+00:00",
+   "excerpt": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe folios. Although five scribal hands and two statistical dialects have been distinguished, computational analyses remain divided because word-frequency scaling and character entropies resemble natural language whereas decipherments fail. Here, an analysis of a locked single-codex partition leaving 125 of 226 indexed pages (55.3%) unopened shows that the script reduces to eleven functional sign…",
+   "authors": [
+    "Per E. Kummervold"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17262",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17262",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "a3cb6851ac6f"
+  },
+  {
+   "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+   "url": "https://arxiv.org/abs/2612.17253",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:30:52+00:00",
+   "excerpt": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where instances of ``No Regret'' heavily outnumber ``Action'' and ``Inaction'', we introduce a cost-sensitive learning approach via a dynamically weighted Cross-Entropy loss function. Furthermore, we concatenate post titles with body texts to maximize contextual…",
+   "authors": [
+    "Md. Ajwad Hossain"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17253",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17253",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "6979989e19c9"
+  },
+  {
+   "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
+   "url": "https://arxiv.org/abs/2612.17247",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:26:17+00:00",
+   "excerpt": "While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information to flow selectively between layers, enabling the extraction of multi-timescale features. Visualization of gate activity across time highlights important regions of ECG waveforms, providing a method for…",
+   "authors": [
+    "Rahul Pemmaraju",
+    "Anshul Voleti",
+    "Aaron D Milstein"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17247",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17247",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "8093596f18b0"
+  },
+  {
+   "title": "Finite Characterizability of $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ Ontologies",
+   "url": "https://arxiv.org/abs/2612.17234",
+   "source_id": "arxiv",
+   "source_name": "arXiv (cs.AI, cs.CL, cs.LG)",
+   "category": "research",
+   "published": "2026-12-10T18:15:54+00:00",
+   "excerpt": "We study finite characterizations of ontologies formulated in the description logics $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ in terms of positive and negative examples. We consider examples in the form of finite interpretations and finite pointed interpretations, the latter exhibiting greater expressive power. We show that every non-tautological $\\mathcal{E\\mkern-2mu LI}$ concept inclusion or equivalence can be characterized by a finite set of pointed examples, while $\\mathcal{E\\mkern-2mu L}$ inclusions and acyclic $\\mathcal{E\\mkern-2mu L}$ equivalences can even be…",
+   "authors": [
+    "Maurice Funk",
+    "Simon Hosemann",
+    "Carsten Lutz"
+   ],
+   "pdf_url": "https://arxiv.org/pdf/2612.17234",
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": "2612.17234",
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "5ccd9c8c7edb"
+  }
+ ],
+ "generated_at": "2026-12-11T07:47:50.529794+00:00",
+ "llm": "none"
+}
