@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-12T21:18:38+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50869724",
+   "engagement": 518,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents"
+   ],
+   "score": 51,
+   "id": "ed455fa4563c"
+  },
+  {
+   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+   "url": "https://vurt.org/articles/leaving-canonical/",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-13T23:31:19+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50882876",
+   "engagement": 247,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "open-source"
+   ],
+   "score": 49,
+   "id": "2468dc43ad8e"
+  },
+  {
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-13T18:47:49+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50879674",
+   "engagement": 96,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents"
+   ],
+   "score": 46,
+   "id": "146a1428f803"
+  },
+  {
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-13T19:06:06+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=50879862",
+   "engagement": 395,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 45,
+   "id": "fca28a214c1b"
+  }
+ ],
+ "generated_at": "2026-12-14T05:53:26.991849+00:00",
+ "llm": "none"
+}
