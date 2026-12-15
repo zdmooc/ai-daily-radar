@@ -1,7 +1,11 @@
 {
- "generated_at": "2026-12-14T22:35:01.979122+00:00",
+ "generated_at": "2026-12-15T12:12:14.045739+00:00",
  "llm": "none",
  "days": [
+  {
+   "date": "2026-12-15",
+   "count": 51
+  },
   {
    "date": "2026-12-14",
    "count": 25
@@ -188,7 +192,7 @@
   "evals": "Évaluation et benchmarks"
  },
  "sources": {
-  "openai": "ok (1463)",
+  "openai": "ok (1466)",
   "deepmind": "ok (100)",
   "anthropic": "ok (293)",
   "mistral": "ok (99)",
@@ -199,6 +203,6 @@
   "marktechpost": "ok (10)",
   "hf-daily-papers": "ok (30)",
   "arxiv": "ok (40)",
-  "hacker-news": "ok (6)"
+  "hacker-news": "ok (9)"
  }
 }
