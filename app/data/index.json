@@ -1,7 +1,11 @@
 {
- "generated_at": "2026-12-16T22:45:58.897258+00:00",
+ "generated_at": "2026-12-17T11:39:51.153394+00:00",
  "llm": "none",
  "days": [
+  {
+   "date": "2026-12-17",
+   "count": 56
+  },
   {
    "date": "2026-12-16",
    "count": 106
@@ -196,7 +200,7 @@
   "evals": "Évaluation et benchmarks"
  },
  "sources": {
-  "openai": "ok (1472)",
+  "openai": "ok (1473)",
   "deepmind": "ok (100)",
   "anthropic": "ok (296)",
   "mistral": "ok (99)",
