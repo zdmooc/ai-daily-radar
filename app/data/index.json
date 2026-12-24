@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T12:25:54.098583+00:00",
+ "generated_at": "2026-12-24T20:50:38.890622+00:00",
  "llm": "none",
  "days": [
   {
    "date": "2026-12-24",
-   "count": 58
+   "count": 69
   },
   {
    "date": "2026-12-23",
@@ -235,10 +235,10 @@
   "huggingface-blog": "ok (100)",
   "mit-tech-review-ai": "ok (10)",
   "mit-news-ai": "ok (50)",
-  "the-decoder": "erreur : ConnectTimeout",
+  "the-decoder": "ok (10)",
   "marktechpost": "ok (10)",
   "hf-daily-papers": "ok (30)",
   "arxiv": "ok (40)",
-  "hacker-news": "ok (30)"
+  "hacker-news": "ok (24)"
  }
 }
