@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-26T01:55:21+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51056347",
+   "engagement": 88,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 46,
+   "id": "fd1532bd72be"
+  },
+  {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-25T19:58:31+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51053188",
+   "engagement": 402,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 45,
+   "id": "ed76c0b96ecd"
+  },
+  {
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51053147",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-25T19:53:20+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51053147",
+   "engagement": 443,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 45,
+   "id": "b10eee39ed43"
+  },
+  {
+   "title": "Evil Attractor States in LLMs",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-25T23:17:07+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51054983",
+   "engagement": 207,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 43,
+   "id": "c95cdd6caf15"
+  },
+  {
+   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-26T09:48:43+00:00",
+   "excerpt": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "open-source",
+    "agents"
+   ],
+   "score": 40,
+   "id": "637c230c06d4"
+  },
+  {
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-26T09:34:32+00:00",
+   "excerpt": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "science",
+    "safety"
+   ],
+   "score": 40,
+   "id": "8a11965a8a45"
+  },
+  {
+   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-26T09:34:13+00:00",
+   "excerpt": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm",
+    "code",
+    "agents"
+   ],
+   "score": 40,
+   "id": "3bd2369a7208"
+  },
+  {
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-26T08:12:33+00:00",
+   "excerpt": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "open-source",
+    "agents",
+    "llm"
+   ],
+   "score": 40,
+   "id": "4f31a417f18d"
+  },
+  {
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-26T08:00:06+00:00",
+   "excerpt": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact appeared first on The Decoder .",
+   "authors": [
+    "Manuel Uth"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 35,
+   "id": "7223e1435775"
+  },
+  {
+   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-26T11:32:50+00:00",
+   "excerpt": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder .",
+   "authors": [
+    "Manuel Uth"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 30,
+   "id": "1857bbc8e206"
+  },
+  {
+   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+   "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-26T10:19:36+00:00",
+   "excerpt": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 30,
+   "id": "a841a80c1c0c"
+  },
+  {
+   "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+   "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2026-12-26T11:16:24+00:00",
+   "excerpt": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 20,
+   "id": "161f3c47fa7b"
+  }
+ ],
+ "generated_at": "2026-12-26T11:40:07.890348+00:00",
+ "llm": "none"
+}
