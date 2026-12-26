@@ -2,6 +2,50 @@
  "date": "2026-12-26",
  "items": [
   {
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-26T15:20:23+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51062008",
+   "engagement": 228,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents"
+   ],
+   "score": 49,
+   "id": "b22f0f4dfc6c"
+  },
+  {
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-26T06:21:09+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51058031",
+   "engagement": 139,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "science"
+   ],
+   "score": 47,
+   "id": "d7a12fe7d65c"
+  },
+  {
    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
    "source_id": "hacker-news",
@@ -22,6 +66,26 @@
    ],
    "score": 46,
    "id": "fd1532bd72be"
+  },
+  {
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-26T15:33:02+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51062162",
+   "engagement": 359,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 45,
+   "id": "55b0486606ad"
   },
   {
    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
@@ -64,6 +128,26 @@
    "id": "b10eee39ed43"
   },
   {
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-26T16:42:17+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51063238",
+   "engagement": 149,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 43,
+   "id": "8fa88aba7f82"
+  },
+  {
    "title": "Evil Attractor States in LLMs",
    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
    "source_id": "hacker-news",
@@ -82,6 +166,31 @@
    "tags": [],
    "score": 43,
    "id": "c95cdd6caf15"
+  },
+  {
+   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-26T13:36:24+00:00",
+   "excerpt": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you're scared of a diagnosis or worried about the cost of treatment, and you could get a dangerously agreeable answer. The article Don't push ChatGPT and other chatbots too hard on medical advice, study…",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "science",
+    "llm"
+   ],
+   "score": 40,
+   "id": "6551f04a5d98"
   },
   {
    "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
@@ -188,6 +297,30 @@
    "id": "4f31a417f18d"
   },
   {
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-26T19:10:36+00:00",
+   "excerpt": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "safety"
+   ],
+   "score": 35,
+   "id": "62186e649009"
+  },
+  {
    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
    "source_id": "the-decoder",
@@ -278,6 +411,6 @@
    "id": "161f3c47fa7b"
   }
  ],
- "generated_at": "2026-12-26T11:40:07.890348+00:00",
+ "generated_at": "2026-12-26T19:41:35.848253+00:00",
  "llm": "none"
 }
