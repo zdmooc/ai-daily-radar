@@ -123,6 +123,28 @@
    "id": "de20f4a0d76e"
   },
   {
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-29T14:26:54+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51104148",
+   "engagement": 855,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 52,
+   "id": "267d9a2dafc2"
+  },
+  {
    "title": "Removing a fraud prevention test from Claude",
    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
    "source_id": "hacker-news",
@@ -227,6 +249,28 @@
    "id": "073729004db0"
   },
   {
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-29T15:45:09+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51105330",
+   "engagement": 380,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 50,
+   "id": "ba1488b8e819"
+  },
+  {
    "title": "Anthropic is stealing researchers' work and banning their accounts?",
    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
    "source_id": "hacker-news",
@@ -272,6 +316,28 @@
    ],
    "score": 49,
    "id": "1e618617d482"
+  },
+  {
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-29T15:18:47+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51104907",
+   "engagement": 174,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 48,
+   "id": "b32dc927a78c"
   },
   {
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -388,6 +454,48 @@
    "id": "7051eb944565"
   },
   {
+   "title": "Why Anthropic is a bad company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-29T18:35:08+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51107845",
+   "engagement": 514,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 46,
+   "id": "316265e313d8"
+  },
+  {
+   "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+   "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-29T16:08:33+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51105698",
+   "engagement": 86,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "safety"
+   ],
+   "score": 46,
+   "id": "da9042ff8e70"
+  },
+  {
    "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
    "source_id": "hacker-news",
@@ -432,6 +540,28 @@
    "id": "237cbba1f2ab"
   },
   {
+   "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+   "url": "https://news.ycombinator.com/item?id=51088098",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-28T14:30:45+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51088098",
+   "engagement": 85,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "code"
+   ],
+   "score": 46,
+   "id": "a24939665b56"
+  },
+  {
    "title": "Fraude – Anthropic Wall of Shame",
    "url": "https://edison-land.github.io/fraude/?lang=en",
    "source_id": "hacker-news",
@@ -472,6 +602,26 @@
    "id": "555a67047e05"
   },
   {
+   "title": "Anthropic has lost the plot",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-29T10:49:54+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51101800",
+   "engagement": 178,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 43,
+   "id": "a7b7571bad22"
+  },
+  {
    "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
    "url": "https://huggingface.co/papers/2612.45079",
    "source_id": "hf-daily-papers",
@@ -496,6 +646,26 @@
    "tags": [],
    "score": 43,
    "id": "bb6d42bf02a6"
+  },
+  {
+   "title": "Opus 5.6 refuses to write Umber Finch",
+   "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-29T20:34:54+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51109563",
+   "engagement": 82,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 41,
+   "id": "6766a1fcc3a8"
   },
   {
    "title": "Why is everyone excited to be unemployed?",
@@ -568,6 +738,54 @@
    ],
    "score": 40,
    "id": "dd0a9142e869"
+  },
+  {
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-29T17:35:23+00:00",
+   "excerpt": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Hacker steals code from two of Google's Gemini AI models appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 35,
+   "id": "bba5642fa7a8"
+  },
+  {
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-29T14:02:07+00:00",
+   "excerpt": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 35,
+   "id": "4ac39f63b94e"
   },
   {
    "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
@@ -664,6 +882,28 @@
    ],
    "score": 35,
    "id": "0a087c821152"
+  },
+  {
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2026-12-29T19:06:07+00:00",
+   "excerpt": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 30,
+   "id": "ca6b9ce61c72"
   },
   {
    "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
@@ -1556,6 +1796,6 @@
    "id": "6be7d344a6e5"
   }
  ],
- "generated_at": "2026-12-29T13:30:28.236982+00:00",
+ "generated_at": "2026-12-29T21:55:04.026520+00:00",
  "llm": "none"
 }
