@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T12:49:10.018027+00:00",
+ "generated_at": "2026-12-30T21:39:29.164262+00:00",
  "llm": "none",
  "days": [
   {
    "date": "2026-12-30",
-   "count": 56
+   "count": 66
   },
   {
    "date": "2026-12-29",
@@ -263,6 +263,6 @@
   "marktechpost": "ok (10)",
   "hf-daily-papers": "ok (30)",
   "arxiv": "ok (40)",
-  "hacker-news": "ok (25)"
+  "hacker-news": "ok (20)"
  }
 }
