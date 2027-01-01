@@ -110,6 +110,28 @@
    "id": "a9aeabbf6af6"
   },
   {
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2027-01-01T16:38:30+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51148557",
+   "engagement": 202,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "llm"
+   ],
+   "score": 48,
+   "id": "776a445a0991"
+  },
+  {
    "title": "Tell HN: Today I have some hope about programming",
    "url": "https://news.ycombinator.com/item?id=51142125",
    "source_id": "hacker-news",
@@ -194,6 +216,26 @@
    "id": "559739f36e01"
   },
   {
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2027-01-01T12:02:37+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51145835",
+   "engagement": 403,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 45,
+   "id": "21f74f94fecf"
+  },
+  {
    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
    "url": "https://twitter.com/thdxr/status/2138493207973376212",
    "source_id": "hacker-news",
@@ -254,6 +296,26 @@
    "id": "26cf138d18d0"
   },
   {
+   "title": "Show HN: Big Wide – A social network built on RSS",
+   "url": "https://bigwide.net/",
+   "source_id": "hacker-news",
+   "source_name": "Hacker News",
+   "category": "community",
+   "published": "2026-12-31T16:57:51+00:00",
+   "excerpt": "",
+   "authors": [],
+   "pdf_url": null,
+   "discussion_url": "https://news.ycombinator.com/item?id=51135410",
+   "engagement": 99,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [],
+   "score": 42,
+   "id": "107e339fd88f"
+  },
+  {
    "title": "Chat titles and location data erroneously shared with fraud prevention provider",
    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
    "source_id": "hacker-news",
@@ -272,6 +334,54 @@
    "tags": [],
    "score": 41,
    "id": "339c32c64d93"
+  },
+  {
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2027-01-01T17:12:50+00:00",
+   "excerpt": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need. The article Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "agents"
+   ],
+   "score": 35,
+   "id": "876d8d407beb"
+  },
+  {
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "category": "news",
+   "published": "2027-01-01T14:58:32+00:00",
+   "excerpt": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training appeared first on The Decoder .",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "business"
+   ],
+   "score": 35,
+   "id": "c4373aa06eae"
   },
   {
    "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
@@ -805,6 +915,30 @@
    "id": "7e90c2c42f64"
   },
   {
+   "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+   "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "category": "news",
+   "published": "2027-01-01T13:30:39+00:00",
+   "excerpt": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company has not published human recordings. The post Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input appeared first on MarkTechPost .",
+   "authors": [
+    "Michal Sutter"
+   ],
+   "pdf_url": null,
+   "discussion_url": null,
+   "engagement": 0,
+   "also_in": [],
+   "arxiv_id": null,
+   "summary": "",
+   "summary_kind": "excerpt",
+   "tags": [
+    "infra"
+   ],
+   "score": 25,
+   "id": "59d0c29af104"
+  },
+  {
    "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
    "url": "https://arxiv.org/abs/2612.51164",
    "source_id": "arxiv",
@@ -1187,6 +1321,6 @@
    "id": "0dfd7c7ed2e3"
   }
  ],
- "generated_at": "2027-01-01T13:38:21.512898+00:00",
+ "generated_at": "2027-01-01T21:49:01.270788+00:00",
  "llm": "none"
 }
